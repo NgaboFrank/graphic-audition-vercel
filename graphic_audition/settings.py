@@ -3,7 +3,11 @@ import os
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 
-SECRET_KEY = os.environ.get("SECRET_KEY", "graphic-audition-final-premium-key")
+SECRET_KEY = os.environ.get(
+    "SECRET_KEY",
+    "graphic-audition-final-premium-key",
+)
+
 DEBUG = os.environ.get("DEBUG", "False").lower() == "true"
 
 ALLOWED_HOSTS = [
@@ -71,15 +75,26 @@ DATABASES = {
 }
 
 AUTH_PASSWORD_VALIDATORS = []
+
 LANGUAGE_CODE = "en-us"
 TIME_ZONE = "Africa/Kigali"
+
 USE_I18N = True
 USE_TZ = True
 
 STATIC_URL = "/static/"
-STATICFILES_DIRS = [BASE_DIR / "main" / "static"]
+
+STATICFILES_DIRS = [
+    BASE_DIR / "main" / "static",
+]
+
 STATIC_ROOT = BASE_DIR / "staticfiles"
+
 WHITENOISE_USE_FINDERS = True
 WHITENOISE_AUTOREFRESH = True
 
 DEFAULT_AUTO_FIELD = "django.db.models.BigAutoField"
+
+# Store Django sessions in signed cookies instead of the SQLite database.
+# This prevents the Vercel deployment from requiring the django_session table.
+SESSION_ENGINE = "django.contrib.sessions.backends.signed_cookies"
