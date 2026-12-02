@@ -1055,3 +1055,23 @@ img{max-width:100%;display:block}
 .quick-service-card:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(25,60,110,.12)}
 .premium-service-top .service-icon-tile{margin-right:auto}
 @media(max-width:560px){.service-icon-tile{width:50px;height:50px;flex-basis:50px;border-radius:14px}.service-icon-tile svg{width:25px;height:25px}}
+
+/* Homepage studio hero — scoped to the homepage only. */
+.ga-studio-hero{position:relative;isolation:isolate;overflow:hidden;display:grid;place-items:center;min-height:clamp(530px,78vh,760px);padding:90px 0 100px;background:radial-gradient(ellipse at 100% 55%,#edf4ff 0%,transparent 42%),radial-gradient(ellipse at 0% 30%,#f0f4fa 0%,transparent 38%),#fff;color:#102b50;text-align:center}
+.ga-studio-inner{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center}
+.ga-hero-label{display:inline-flex;align-items:center;gap:9px;padding:8px 15px;border:1px solid #e0e6ee;border-radius:999px;background:rgba(255,255,255,.8);color:#52647b;font-size:.85rem;font-weight:600;margin:0 0 30px}
+.ga-hero-label span{width:8px;height:8px;border-radius:50%;background:var(--yellow,#f4cb3d)}
+.ga-studio-hero h1{font-size:clamp(2.65rem,5.8vw,5.5rem);line-height:1.12;letter-spacing:-.045em;font-weight:800;max-width:1050px;margin:0;color:#102b50}
+.ga-studio-hero h1 span{color:#1758ac;background:linear-gradient(100deg,#123c79,#427fe0);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.ga-hero-description{font-size:clamp(1rem,1.3vw,1.18rem);line-height:1.75;max-width:650px;color:#58677c;margin:26px auto 0}
+.ga-hero-actions{display:flex;justify-content:center;flex-wrap:wrap;gap:14px;margin-top:34px}
+.ga-hero-actions a{display:inline-flex;align-items:center;justify-content:center;gap:14px;padding:15px 23px;border-radius:12px;font-weight:700;font-size:.95rem;transition:transform .2s ease,box-shadow .2s ease;text-decoration:none}
+.ga-hero-primary{background:linear-gradient(110deg,#123566,#2365bd);color:#fff;border:1px solid transparent}
+.ga-hero-secondary{background:#fff;color:#163c70;border:1px solid #dce3ed}
+.ga-hero-actions a:hover{transform:translateY(-2px);box-shadow:0 8px 20px #163c7018}
+.ga-hero-actions a:focus-visible{outline:3px solid #2365bd;outline-offset:4px}
+.ga-hero-shape{position:absolute;pointer-events:none;z-index:0}
+.ga-hero-shape-one{width:64px;height:64px;border:1px solid #a8bdd9;border-radius:16px;right:16%;top:13%;transform:rotate(16deg);opacity:.65}
+.ga-hero-shape-two{width:45px;height:45px;border-radius:13px;background:linear-gradient(135deg,#d9e5f6,#edf3fc);left:13%;bottom:15%;transform:rotate(-12deg)}
+@media(max-width:680px){.ga-studio-hero{min-height:0;padding:82px 0 76px}.ga-studio-hero h1{font-size:clamp(2.3rem,8vw,3.5rem)}.ga-desktop-break{display:none}.ga-hero-label{margin-bottom:24px}.ga-hero-description{margin-top:20px}.ga-hero-shape{opacity:.35}.ga-hero-shape-one{right:5%;top:5%;width:34px;height:34px}.ga-hero-shape-two{left:4%;bottom:5%;width:28px;height:28px}.ga-hero-actions{gap:10px;margin-top:26px}.ga-hero-actions a{padding:13px 17px}}
+@media(prefers-reduced-motion:reduce){.ga-studio-hero .reveal{opacity:1;transform:none;transition:none}.ga-hero-actions a{transition:none}}
