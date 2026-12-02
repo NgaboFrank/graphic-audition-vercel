@@ -1041,3 +1041,17 @@ img{max-width:100%;display:block}
 @media (max-width:680px){
   .premium-service-grid,.process-grid,.summary-grid,.contact-extra-grid,.premium-values-grid{grid-template-columns:1fr}
 }
+
+/* Service icons: compact gradient tiles, inspired by the supplied reference. */
+.service-icon-tile{width:56px;height:56px;display:grid;place-items:center;flex:0 0 56px;border-radius:16px;color:#fff;background:linear-gradient(135deg,#9333ea,#c026d3);box-shadow:0 8px 18px rgba(42,51,83,.12)}
+.service-icon-tile svg{width:28px;height:28px;display:block}
+.quick-service-card:nth-child(2) .service-icon-tile,.premium-service-card:nth-child(2) .service-icon-tile{background:linear-gradient(135deg,#ff6a00,#ef2222)}
+.quick-service-card:nth-child(3) .service-icon-tile,.premium-service-card:nth-child(3) .service-icon-tile{background:linear-gradient(135deg,#0ba5e9,#1263e6)}
+.quick-service-card:nth-child(4) .service-icon-tile,.premium-service-card:nth-child(4) .service-icon-tile{background:linear-gradient(135deg,#00bf92,#009b8c)}
+.quick-service-card:nth-child(5) .service-icon-tile,.premium-service-card:nth-child(5) .service-icon-tile{background:linear-gradient(135deg,#4764ed,#6846d7)}
+.quick-service-card:nth-child(6) .service-icon-tile,.premium-service-card:nth-child(6) .service-icon-tile{background:linear-gradient(135deg,#ff8c1a,#ed3535)}
+.quick-service-card h3{margin-top:20px}
+.quick-service-card{transition:transform .25s ease,box-shadow .25s ease}
+.quick-service-card:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(25,60,110,.12)}
+.premium-service-top .service-icon-tile{margin-right:auto}
+@media(max-width:560px){.service-icon-tile{width:50px;height:50px;flex-basis:50px;border-radius:14px}.service-icon-tile svg{width:25px;height:25px}}
