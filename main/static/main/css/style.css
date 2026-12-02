@@ -1111,3 +1111,5 @@ img{max-width:100%;display:block}
 
 /* Reduce only the About page main heading. */
 .page-title.ga-about-title{font-size:clamp(1.65rem,2.8vw,2.5rem)}
+
+.ga-project-form .ga-contact-payment{display:flex;align-items:center;justify-content:center;width:100%;box-sizing:border-box;padding:13px 18px;border:1px solid #2365bd;border-radius:9px;background:#fff;color:#1758ac;margin-top:16px;text-decoration:none;font-weight:700}.ga-project-form .ga-contact-payment:hover{background:#edf4ff}
