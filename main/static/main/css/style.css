@@ -1153,3 +1153,10 @@ input::placeholder,textarea::placeholder{color:#a0a6b1}
 .footer-brand-card,.footer-cta-card{background:#141414;border-color:var(--ga-border)}
 .footer-bottom{border-color:var(--ga-border);color:var(--muted)}
 a:focus-visible,button:focus-visible{outline:2px solid #78aaff;outline-offset:4px}
+
+/* White typography throughout the dark website; preserve button and logo contrast. */
+:root{--text:#fff;--muted:#fff;--blue:#fff;--blue-deep:#fff}
+body :is(h1,h2,h3,h4,h5,h6,p,label,small,.section-kicker,.page-sub,.footer-line,.footer-links a,.footer-links li,.footer-bottom,.nav-links a:not(.nav-cta),.ga-contact-channel,.ga-contact-channel strong,.ga-contact-channel small,.ga-form-note,.service-tag,.masonry-tag,.portfolio-filter-chip,.ga-contact-payment){color:#fff}
+.ga-studio-hero h1 span,.ga-contact-hero h1 span,.ga-about-title span{background:none;color:#fff;-webkit-text-fill-color:#fff}
+.ga-project-form .ga-contact-payment,.ga-hero-secondary,.btn-outline-blue{color:#fff}
+input::placeholder,textarea::placeholder{color:#d1d5db}
