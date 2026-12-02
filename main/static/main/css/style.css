@@ -1104,3 +1104,7 @@ img{max-width:100%;display:block}
 .ga-form-note{font-size:.78rem;color:#667085;text-align:center;margin:12px 0 0}
 @media(max-width:820px){.ga-contact-grid{grid-template-columns:1fr;gap:32px}.ga-contact-hero{padding:56px 0}.ga-contact-section{padding:36px 0 56px}}
 @media(max-width:520px){.ga-form-fields{grid-template-columns:1fr;gap:16px}.ga-project-form{padding:20px}.ga-contact-hero h1{font-size:2.25rem}}
+
+/* Match the contact hero typography on the About page. */
+.page-title.ga-about-title{color:#102b50;font-size:clamp(2.2rem,4.2vw,3.8rem);line-height:1.15;letter-spacing:-.035em;font-weight:700}
+.ga-about-title span{color:#2365bd;background:linear-gradient(100deg,#123c79,#427fe0);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent}
