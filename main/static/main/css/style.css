@@ -1174,3 +1174,6 @@ input::placeholder,textarea::placeholder{color:#d1d5db}
 .nav-links .nav-cta:hover,.btn-yellow:hover,.package-btn:hover{background:#22519c;color:#fff}
 
 .ga-work-status{display:inline-flex;align-items:center;justify-content:center;gap:9px;margin:28px auto 0;padding:8px 14px;border:1px solid #292929;border-radius:999px;background:#141414;color:#fff;font-size:.72rem;font-weight:600;letter-spacing:.035em}.ga-work-status span{width:8px;height:8px;flex:0 0 8px;border-radius:50%;background:#4389ff;animation:ga-status-pulse 2s ease-out infinite}@keyframes ga-status-pulse{0%{box-shadow:0 0 0 0 #4389ff99}75%,100%{box-shadow:0 0 0 8px #4389ff00}}@media(prefers-reduced-motion:reduce){.ga-work-status span{animation:none}}
+
+/* Keep availability above the homepage headline. */
+.ga-studio-hero .ga-studio-inner > .ga-work-status { order: -1; margin: 0 auto 24px !important; position: static; }
