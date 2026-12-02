@@ -1107,4 +1107,5 @@ img{max-width:100%;display:block}
 
 /* Match the contact hero typography on the About page. */
 .page-title.ga-about-title{color:#102b50;font-size:clamp(2.2rem,4.2vw,3.8rem);line-height:1.15;letter-spacing:-.035em;font-weight:700}
+@media(max-width:520px){.page-title.ga-about-title{font-size:2.25rem}}
 .ga-about-title span{color:#2365bd;background:linear-gradient(100deg,#123c79,#427fe0);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent}
