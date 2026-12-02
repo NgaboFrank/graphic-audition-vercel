@@ -1160,3 +1160,10 @@ body :is(h1,h2,h3,h4,h5,h6,p,label,small,.section-kicker,.page-sub,.footer-line,
 .ga-studio-hero h1 span,.ga-contact-hero h1 span,.ga-about-title span{background:none;color:#fff;-webkit-text-fill-color:#fff}
 .ga-project-form .ga-contact-payment,.ga-hero-secondary,.btn-outline-blue{color:#fff}
 input::placeholder,textarea::placeholder{color:#d1d5db}
+
+/* Floating decorative squares on both sides of the homepage hero. */
+.ga-hero-shape-two{animation:ga-float-square 7s ease-in-out infinite}
+.ga-hero-shape-right{width:45px;height:45px;border-radius:13px;background:#192232;right:13%;top:19%;transform:rotate(-12deg);animation:ga-float-square 7s ease-in-out -3.5s infinite}
+@keyframes ga-float-square{0%,100%{transform:translateY(0) rotate(-12deg)}50%{transform:translateY(-22px) rotate(12deg)}}
+@media(max-width:680px){.ga-hero-shape-right{right:4%;top:5%;width:28px;height:28px}}
+@media(prefers-reduced-motion:reduce){.ga-hero-shape-two,.ga-hero-shape-right{animation:none}}
