@@ -1078,7 +1078,7 @@ img{max-width:100%;display:block}
 
 /* Graphic Audition project inquiry page */
 .ga-contact-hero{text-align:center;padding:76px 0 68px;background:radial-gradient(ellipse at 0 50%,#eef2f7,transparent 48%),radial-gradient(ellipse at 100% 0,#edf4ff,transparent 45%),#fff}
-.ga-contact-hero h1{margin:0;color:#102b50;font-size:clamp(2.2rem,4.2vw,3.8rem);line-height:1.15;letter-spacing:-.035em}
+.ga-contact-hero h1,.page-title.ga-about-title{margin:0;color:#102b50;font-size:clamp(2.2rem,4.2vw,3.8rem);line-height:1.15;letter-spacing:-.035em;font-weight:700}
 .ga-contact-hero h1 span{color:#2365bd;background:linear-gradient(100deg,#123c79,#427fe0);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent}
 .ga-contact-hero p{max-width:650px;margin:18px auto 0;color:#58677c;font-size:1.06rem;line-height:1.7}
 .ga-contact-section{padding:56px 0 80px;background:#fff}
@@ -1106,6 +1106,5 @@ img{max-width:100%;display:block}
 @media(max-width:520px){.ga-form-fields{grid-template-columns:1fr;gap:16px}.ga-project-form{padding:20px}.ga-contact-hero h1{font-size:2.25rem}}
 
 /* Match the contact hero typography on the About page. */
-.page-title.ga-about-title{color:#102b50;font-size:clamp(2.2rem,4.2vw,3.8rem);line-height:1.15;letter-spacing:-.035em;font-weight:700}
 @media(max-width:520px){.page-title.ga-about-title{font-size:2.25rem}}
 .ga-about-title span{color:#2365bd;background:linear-gradient(100deg,#123c79,#427fe0);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent}
