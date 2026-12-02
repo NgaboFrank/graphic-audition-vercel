@@ -1118,3 +1118,38 @@ img{max-width:100%;display:block}
 
 /* Refined software app tiles */
 .ga-tool-card{padding:16px;gap:13px;border-radius:20px;background:#f7f9fb;border:1px solid #e1e6ec}.ga-tool-icon{width:44px;height:44px;flex-basis:44px;border-radius:12px;border:1px solid #ffffff25;box-shadow:inset 0 1px 2px #ffffff30,0 3px 8px #102b501a;font-size:23px;letter-spacing:-1px}.ga-tool-icon svg{width:29px;height:29px;display:block}.ga-tool-icon-1{background:linear-gradient(145deg,#414750,#171b22)}.ga-tool-icon-2,.ga-tool-icon-3{background:linear-gradient(145deg,#292475,#101040);color:#b7a9ff}.ga-tool-icon-4{background:linear-gradient(145deg,#073650,#001c35);color:#31a8ff}.ga-tool-icon-5{background:#c8fa24}.ga-tool-icon-6{background:#27232e}.ga-tool-icon-7,.ga-tool-icon-8{background:linear-gradient(145deg,#35383e,#101114)}.ga-tool-icon-9{background:linear-gradient(145deg,#df9876,#ba6040)}
+
+/* Site-wide dark appearance. Preserve layouts, imagery and brand accents. */
+:root{color-scheme:dark;--text:#f3f4f6;--muted:#a9b0bc;--blue:#78aaff;--blue-deep:#b3ceff;--shadow:0 10px 30px #0003;--ga-bg:#080808;--ga-panel:#141414;--ga-border:#292929}
+html,body{background:var(--ga-bg);color:var(--text)}
+.site-header{background:#0b0b0bf2;border-color:var(--ga-border)}
+.brand-text strong,.nav-links a{color:#f3f4f6}
+.brand-text small{color:var(--muted)}
+.nav-links .nav-cta,.btn-yellow,.package-btn{color:#172238;background:#f3c83b}
+.menu-btn{background:#242424;color:#fff}
+@media(max-width:820px){.nav-links{background:#141414;border:1px solid var(--ga-border)}}
+.patterned-section{background:#080808}
+.quick-services-section,.trust-strip,.why-section,.packages-section,.process-section,.about-values-section,.ga-contact-section,.ga-tools-section{background:var(--ga-bg)}
+.ga-studio-hero,.ga-contact-hero{background:radial-gradient(ellipse at 85% 15%,#101b2e 0%,transparent 45%),#080808;color:var(--text)}
+.ga-studio-hero h1,.ga-contact-hero h1,.page-title.ga-about-title{color:#f4f5f7}
+.ga-studio-hero h1 span,.ga-contact-hero h1 span,.ga-about-title span{background:linear-gradient(100deg,#b2ceff,#629aff);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.ga-hero-shape-two{background:#192232}
+.ga-hero-secondary,.btn-outline-blue{background:#141414;color:#e7edf8;border-color:#353d4b}
+.ga-hero-primary,.ga-contact-submit{background:linear-gradient(100deg,#204e99,#3266bc);color:white}
+.logo-card,.about-card,.service-row,.why-card,.featured-card,.review-card,.masonry-card,.quick-service-card,.feature-highlight,.trust-item,.home-work-card,.about-note-card,.about-value,.page-hero-card,.premium-service-card,.process-card,.summary-card,.contact-extra-card,.contact-card,.contact-side-card,.ga-project-form,.ga-tool-card,.floating-card{background:var(--ga-panel);border:1px solid var(--ga-border);box-shadow:var(--shadow)}
+.masonry-card img,.home-work-image{background:#111}
+.hero-mini-stat,.service-number,.service-tag,.masonry-tag,.about-note-card span,.ga-contact-icon,.portfolio-filter-chip{background:#202020;border-color:#303030;color:#b9d1ff}
+.active-chip{background:#203455;color:#d6e5ff;border-color:#35527c}
+.ga-tools-section h2,.ga-tool-card h3,.ga-contact-info h2,.ga-contact-follow h3,.ga-contact-channel,.ga-form-fields label,.featured-copy h3,.masonry-copy h3,.home-work-copy h3,.about-value h3,.quick-service-card h3,.service-row h3,.why-card h3,.feature-highlight h3,.trust-item strong,.about-note-card h3,.contact-card h2,.contact-side-card h3{color:#f3f4f6}
+.section-kicker,.section-kicker.dark,.section-sub,.page-sub,.section-copy p,.service-row p,.why-copy p,.why-card p,.featured-copy p,.review-card p,.masonry-copy p,.quick-service-card p,.feature-highlight p,.trust-item span,.home-work-copy p,.about-main-copy p,.about-note-card p,.about-value p,.premium-service-card p,.process-card p,.summary-card p,.about-premium-copy p,.contact-extra-card p,.contact-intro,.contact-benefits li,.contact-option span,.ga-hero-description,.ga-contact-hero p,.ga-contact-info p,.ga-contact-channel small,.ga-form-note,.ga-tool-card p{color:var(--muted)}
+.ga-contact-follow,.contact-option,.contact-benefits li{border-color:var(--ga-border)}
+.ga-form-fields input,.ga-form-fields select,.ga-form-fields textarea,.contact-card input,.contact-card select,.contact-card textarea{background:#0d0d0d;color:#f3f4f6;border:1px solid #393939;border-radius:9px}
+input::placeholder,textarea::placeholder{color:#a0a6b1}
+.ga-project-form .ga-contact-payment{background:#141414;color:#a9c9ff;border-color:#4569a1}
+.ga-project-form .ga-contact-payment:hover{background:#1b293f}
+.hero-section,.contact-hero,.cta-section,.story-card,.package-card-dark,.package-card-featured{background:linear-gradient(135deg,#101010,#131c2b);color:#fff}
+.story-card,.package-card{border:1px solid var(--ga-border)}
+.site-footer,.premium-footer{background:#0b0b0b;color:#f3f4f6;border-top:1px solid var(--ga-border)}
+.footer-brand-card,.footer-cta-card{background:#141414;border-color:var(--ga-border)}
+.footer-bottom{border-color:var(--ga-border);color:var(--muted)}
+a:focus-visible,button:focus-visible{outline:2px solid #78aaff;outline-offset:4px}
