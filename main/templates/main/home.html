@@ -1,39 +1,16 @@
 {% extends 'main/base.html' %}{% load static %}
 {% block content %}
 <main>
-<section class="hero-section hero-toplink hero-premium-100">
-  <div class="container hero-grid refined-hero-grid">
-    <div class="hero-copy reveal">
-      <p class="eyebrow">Graphic Audition #CreativeGrowth</p>
-      <h1>Your Partner For Your Brand’s Visual Growth!</h1>
-      <p class="hero-text">
-        We craft high-quality, conversion-focused branding, social media visuals, flyers, mockups, and websites that help your business stand out with confidence.
-      </p>
-      <div class="hero-actions">
-        <a href="/portfolio/" class="btn btn-yellow">VIEW OUR WORK</a>
-        <a href="/contact/" class="btn btn-link top-link-style">GET IN TOUCH <span>→</span></a>
-      </div>
-      <div class="hero-stats">
-        {% for stat in stats %}
-        <div class="stat-pill">
-          <strong>{{ stat.number }}</strong>
-          <span>{{ stat.label }}</span>
-        </div>
-        {% endfor %}
-      </div>
-    </div>
-
-    <div class="hero-premium-panel reveal delay-1">
-      <div class="toplink-showcase-card">
-        <div class="showcase-label">Featured Creative</div>
-        <img src="{% static 'main/images/ga-creative-flyer.jpg' %}" alt="Featured creative work">
-      </div>
-      <div class="hero-floating-badge badge-one">
-        <span>Brand Identity</span>
-      </div>
-      <div class="hero-floating-badge badge-two">
-        <span>Website Design</span>
-      </div>
+<section class="ga-studio-hero">
+  <div class="ga-hero-shape ga-hero-shape-one" aria-hidden="true"></div>
+  <div class="ga-hero-shape ga-hero-shape-two" aria-hidden="true"></div>
+  <div class="container ga-studio-inner reveal">
+    <p class="ga-hero-label"><span aria-hidden="true"></span> Graphic Audition · Creative Studio</p>
+    <h1>Design that makes<br class="ga-desktop-break"> <span>your brand stand out.</span></h1>
+    <p class="ga-hero-description">From distinctive brand identities to engaging visuals and modern websites, we create digital experiences that help your business grow with confidence.</p>
+    <div class="ga-hero-actions">
+      <a href="/contact/" class="ga-hero-primary">Start a Project <span aria-hidden="true">↗</span></a>
+      <a href="/portfolio/" class="ga-hero-secondary">View Our Work <span aria-hidden="true">→</span></a>
     </div>
   </div>
 </section>
