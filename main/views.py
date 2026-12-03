@@ -51,7 +51,7 @@ BASE_CONTEXT = {
         {
             "name": "Graphic Audition December Campaign",
             "desc": "Promotional flyer showcasing our web design and digital business solutions.",
-            "image": "main/images/December MindCare Dashboard Poster copy.jpg"
+            "image": "main/images/graphic-audition-december.jpg"
         },
         {
             "name": "Rooted Institute Training",
