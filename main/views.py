@@ -49,6 +49,11 @@ BASE_CONTEXT = {
 
     "portfolio": [
         {
+            "name": "Graphic Audition December Campaign",
+            "desc": "Promotional flyer showcasing our web design and digital business solutions.",
+            "image": "main/images/December MindCare Dashboard Poster copy.jpg"
+        },
+        {
             "name": "Rooted Institute Training",
             "desc": "Rooted Institute data analytics training campaign visual.",
             "image": "main/images/rooted-training1.png"
