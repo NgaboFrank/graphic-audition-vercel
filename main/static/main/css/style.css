@@ -1177,3 +1177,60 @@ input::placeholder,textarea::placeholder{color:#d1d5db}
 
 /* Keep availability above the homepage headline. */
 .ga-studio-hero .ga-studio-inner > .ga-work-status { order: -1; margin: 0 auto 24px !important; position: static; }
+
+
+/* Ambient airflow — original, soft-moving ribbons behind the dark page content. */
+:is(.ga-studio-hero,.page-hero,.ga-contact-hero,.about-section,.about-premium-section) {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+}
+:is(.ga-studio-hero,.page-hero,.ga-contact-hero,.about-section,.about-premium-section)::before,
+:is(.ga-studio-hero,.page-hero,.ga-contact-hero,.about-section,.about-premium-section)::after {
+  content: "";
+  position: absolute;
+  inset: -45% -22%;
+  z-index: -1;
+  pointer-events: none;
+  background-repeat: no-repeat;
+  transform-origin: 50% 50%;
+  opacity: .78;
+}
+/* Wide, diffused curves with a delicate silver edge, not a bright neon glow. */
+:is(.ga-studio-hero,.page-hero,.ga-contact-hero,.about-section,.about-premium-section)::before {
+  background-image:
+    radial-gradient(ellipse at 17% 112%, transparent 46%, rgba(178,190,209,.018) 49%, rgba(180,190,207,.075) 53%, rgba(210,217,230,.13) 54%, rgba(159,174,197,.05) 56%, transparent 63%),
+    radial-gradient(ellipse at 93% -11%, transparent 36%, rgba(158,175,202,.045) 42%, rgba(187,199,218,.09) 46%, rgba(175,187,207,.03) 50%, transparent 56%);
+  animation: ga-airflow-drift 17s ease-in-out infinite alternate;
+}
+:is(.ga-studio-hero,.page-hero,.ga-contact-hero,.about-section,.about-premium-section)::after {
+  background-image:
+    radial-gradient(ellipse at 92% 105%, transparent 37%, rgba(176,185,203,.016) 41%, rgba(197,207,224,.095) 45%, rgba(162,179,206,.04) 47%, transparent 54%),
+    radial-gradient(ellipse at 11% 12%, rgba(160,174,196,.055), transparent 50%);
+  opacity: .7;
+  animation: ga-airflow-return 23s ease-in-out -8s infinite alternate;
+}
+@keyframes ga-airflow-drift {
+  from { transform: translate3d(-8%,6%,0) rotate(-12deg) scale(1.04); }
+  to   { transform: translate3d(10%,-7%,0) rotate(8deg) scale(1.15); }
+}
+@keyframes ga-airflow-return {
+  from { transform: translate3d(8%,-5%,0) rotate(10deg) scale(1.12); }
+  to   { transform: translate3d(-9%,6%,0) rotate(-8deg) scale(1.03); }
+}
+.about-section::before,.about-premium-section::before { animation-delay: -7s; }
+.about-section::after,.about-premium-section::after { animation-delay: -15s; }
+@media (max-width: 680px) {
+  :is(.ga-studio-hero,.page-hero,.ga-contact-hero,.about-section,.about-premium-section)::before,
+  :is(.ga-studio-hero,.page-hero,.ga-contact-hero,.about-section,.about-premium-section)::after {
+    inset: -25% -38%;
+    opacity: .64;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  :is(.ga-studio-hero,.page-hero,.ga-contact-hero,.about-section,.about-premium-section)::before,
+  :is(.ga-studio-hero,.page-hero,.ga-contact-hero,.about-section,.about-premium-section)::after {
+    animation: none;
+    transform: none;
+  }
+}
