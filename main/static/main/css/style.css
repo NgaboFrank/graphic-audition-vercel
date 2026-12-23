@@ -921,7 +921,7 @@ img{max-width:100%;display:block}
 .process-card span{
   display:inline-flex;width:44px;height:44px;border-radius:14px;
   align-items:center;justify-content:center;
-  background:var(--blue);color:#fff;font-weight:800;margin-bottom:14px;
+  background:#2959a9;color:#fff;font-weight:800;margin-bottom:14px;
 }
 .process-card p{color:#6b7588;margin:0}
 
