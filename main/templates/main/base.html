@@ -41,7 +41,7 @@
       var reload = !!navigation && navigation.type === 'reload';
       var internal = false;
       try { internal = !!document.referrer && new URL(document.referrer).origin === location.origin; } catch(ignored) {}
-      if(!reload && (internal || (navigation && navigation.type === 'back_forward'))) return;
+      if(reload || internal || (navigation && navigation.type === 'back_forward')) return;
       document.documentElement.classList.add('ga-welcome-active');
     })();
   </script>
