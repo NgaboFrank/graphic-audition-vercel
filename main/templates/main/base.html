@@ -10,8 +10,92 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="{% static 'main/css/style.css' %}">
+
+  <style>
+    /* Graphic Audition: short, original handwritten entrance animation. */
+    .ga-welcome-intro{display:none}
+    html.ga-welcome-active{background:#080808;overflow:hidden}
+    .ga-welcome-active .ga-welcome-intro{
+      display:grid;place-items:center;position:fixed;inset:0;z-index:10000;
+      background:#080808;cursor:default;
+      animation:ga-welcome-exit .42s ease 2.02s both;
+    }
+    .ga-welcome-intro svg{width:clamp(220px,30vw,340px);height:auto;overflow:visible}
+    .ga-welcome-intro .ga-welcome-stroke{
+      fill:none;stroke:url(#gaWelcomeInk);stroke-width:5.6;stroke-linecap:round;stroke-linejoin:round;
+      stroke-dasharray:1;stroke-dashoffset:1;
+      animation:ga-welcome-write var(--write-time) cubic-bezier(.4,0,.55,1) var(--write-delay) forwards;
+    }
+    @keyframes ga-welcome-write{to{stroke-dashoffset:0}}
+    @keyframes ga-welcome-exit{0%{opacity:1;visibility:visible}99%{visibility:visible}100%{opacity:0;visibility:hidden}}
+    @media(prefers-reduced-motion:reduce){
+      html.ga-welcome-active{overflow:visible}
+      .ga-welcome-active .ga-welcome-intro{display:none;animation:none}
+    }
+  </style>
+  <script>
+    (function(){
+      if(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      var navigation = window.performance && performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+      var reload = !!navigation && navigation.type === 'reload';
+      var seen = false;
+      try {
+        seen = sessionStorage.getItem('ga-welcome-seen-v1') === '1';
+        sessionStorage.setItem('ga-welcome-seen-v1','1');
+      } catch(error) {
+        try { seen = !!document.referrer && new URL(document.referrer).origin === location.origin; } catch(ignored) {}
+      }
+      if(seen && !reload) return;
+      document.documentElement.classList.add('ga-welcome-active');
+    })();
+  </script>
 </head>
 <body>
+
+<div class="ga-welcome-intro" id="ga-welcome-intro" aria-hidden="true">
+  <svg viewBox="0 0 308 104" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <defs>
+      <linearGradient id="gaWelcomeInk" x1="0%" y1="0%" x2="100%" y2="0%">
+        <stop offset="0%" stop-color="#8bb7ff"/>
+        <stop offset="100%" stop-color="#3b73d4"/>
+      </linearGradient>
+    </defs>
+    <path class="ga-welcome-stroke" pathLength="1" style="--write-time:.38s;--write-delay:.08s" d="M15 22 C12 42 8 73 19 79 C30 86 39 59 45 37 C40 58 38 82 49 80 C61 77 72 43 78 23 C77 42 70 58 73 65"/>
+    <path class="ga-welcome-stroke" pathLength="1" style="--write-time:.24s;--write-delay:.46s" d="M73 65 C84 65 98 55 94 49 C87 39 73 55 73 67 C73 82 89 84 103 69"/>
+    <path class="ga-welcome-stroke" pathLength="1" style="--write-time:.29s;--write-delay:.70s" d="M103 69 C115 53 126 28 119 20 C108 9 99 47 100 67 C100 82 113 82 127 68"/>
+    <path class="ga-welcome-stroke" pathLength="1" style="--write-time:.22s;--write-delay:.99s" d="M151 54 C143 44 128 51 125 66 C121 82 141 86 155 70"/>
+    <path class="ga-welcome-stroke" pathLength="1" style="--write-time:.23s;--write-delay:1.21s" d="M176 53 C165 44 151 55 151 69 C151 84 171 85 179 69 C185 56 177 47 170 52 C170 61 182 65 190 57"/>
+    <path class="ga-welcome-stroke" pathLength="1" style="--write-time:.33s;--write-delay:1.44s" d="M190 57 C193 54 195 50 198 53 C204 56 198 72 197 79 C203 65 212 51 219 54 C227 57 215 78 221 78 C227 65 234 52 241 55 C249 59 239 76 246 79 C251 81 257 74 262 67"/>
+    <path class="ga-welcome-stroke" pathLength="1" style="--write-time:.23s;--write-delay:1.77s" d="M262 67 C274 65 285 56 280 50 C273 42 260 55 260 67 C260 83 278 85 295 70"/>
+  </svg>
+</div>
+<script>
+  (function(){
+    var root = document.documentElement;
+    var intro = document.getElementById('ga-welcome-intro');
+    if(!root.classList.contains('ga-welcome-active') || !intro) return;
+    var timeout;
+    function finish(){
+      root.classList.remove('ga-welcome-active');
+      clearTimeout(timeout);
+      document.removeEventListener('keydown',onKey);
+      document.removeEventListener('focusin',finish);
+      window.removeEventListener('pageshow',onPageShow);
+      intro.remove();
+    }
+    function onKey(event){if(event.key === 'Escape') finish();}
+    function onPageShow(event){if(event.persisted) finish();}
+    intro.addEventListener('click',finish,{once:true});
+    intro.addEventListener('animationend',function(event){
+      if(event.target === intro && event.animationName === 'ga-welcome-exit') finish();
+    });
+    document.addEventListener('keydown',onKey);
+    document.addEventListener('focusin',finish,{once:true});
+    window.addEventListener('pageshow',onPageShow);
+    timeout = setTimeout(finish,2600);
+  })();
+</script>
+
 <header class="site-header">
   <div class="container nav-wrap">
     <a href="/" class="brand-mark">
