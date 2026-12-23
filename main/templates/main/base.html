@@ -18,7 +18,7 @@
     .ga-welcome-active .ga-welcome-intro{
       display:grid;place-items:center;position:fixed;inset:0;z-index:10000;
       background:#080808;cursor:default;
-      animation:ga-welcome-exit .42s ease 2.02s both;
+      animation:ga-welcome-exit .42s ease 2.58s both;
     }
     .ga-welcome-intro svg{width:clamp(220px,30vw,340px);height:auto;overflow:visible}
     .ga-welcome-intro .ga-welcome-stroke{
@@ -92,7 +92,7 @@
     document.addEventListener('keydown',onKey);
     document.addEventListener('focusin',finish,{once:true});
     window.addEventListener('pageshow',onPageShow);
-    timeout = setTimeout(finish,2600);
+    timeout = setTimeout(finish,3100);
   })();
 </script>
 
